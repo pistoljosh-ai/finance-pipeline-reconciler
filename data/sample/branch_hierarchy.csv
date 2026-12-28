@@ -1,0 +1,9 @@
+branch_code,branch_name,region,district,is_active
+BR-101,Northline Metro,Northeast,District A,true
+BR-102,Harbor Point,Northeast,District A,true
+BR-103,Lakeshore,Midwest,District B,true
+BR-104,Prairie Junction,Midwest,District B,true
+BR-105,Gulf Coast,South,District C,true
+BR-106,Piedmont,South,District C,true
+BR-107,Cascade,West,District D,true
+BR-108,Desert Ridge,West,District D,true

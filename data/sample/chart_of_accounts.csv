@@ -1,0 +1,11 @@
+account_code,account_name,pnl_category,pnl_section,normal_balance,include_in_pnl
+4000,Service Revenue,Service Revenue,REVENUE,CREDIT,true
+4100,Parts Revenue,Parts Revenue,REVENUE,CREDIT,true
+4200,Contract Revenue,Contract Revenue,REVENUE,CREDIT,true
+5000,Direct Labor,Direct Labor,EXPENSE,DEBIT,true
+5100,Materials & Supplies,Materials & Supplies,EXPENSE,DEBIT,true
+5200,Subcontractors,Subcontractors,EXPENSE,DEBIT,true
+6000,Fleet & Vehicles,Fleet & Vehicles,EXPENSE,DEBIT,true
+6100,Occupancy,Occupancy,EXPENSE,DEBIT,true
+6200,Other Operating,Other Operating,EXPENSE,DEBIT,true
+9000,Suspense Clearing,Suspense Clearing,BALANCE_SHEET,DEBIT,false

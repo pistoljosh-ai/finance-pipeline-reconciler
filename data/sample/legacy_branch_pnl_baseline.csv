@@ -1,0 +1,217 @@
+branch_code,period,pnl_category,amount
+BR-101,2026-10,Contract Revenue,2887.22
+BR-101,2026-10,Direct Labor,-3967.02
+BR-101,2026-10,Fleet & Vehicles,-2374.05
+BR-101,2026-10,Materials & Supplies,-4095.47
+BR-101,2026-10,Occupancy,-4903.81
+BR-101,2026-10,Other Operating,-4209.84
+BR-101,2026-10,Parts Revenue,2189.70
+BR-101,2026-10,Service Revenue,3263.72
+BR-101,2026-10,Subcontractors,-4400.03
+BR-101,2026-11,Contract Revenue,3108.10
+BR-101,2026-11,Direct Labor,-6226.29
+BR-101,2026-11,Fleet & Vehicles,-2715.18
+BR-101,2026-11,Materials & Supplies,-2842.04
+BR-101,2026-11,Occupancy,-3401.87
+BR-101,2026-11,Other Operating,-3185.91
+BR-101,2026-11,Parts Revenue,4699.77
+BR-101,2026-11,Service Revenue,3274.72
+BR-101,2026-11,Subcontractors,-2661.61
+BR-101,2026-12,Contract Revenue,3550.28
+BR-101,2026-12,Direct Labor,-4615.34
+BR-101,2026-12,Fleet & Vehicles,-4170.24
+BR-101,2026-12,Materials & Supplies,-2982.89
+BR-101,2026-12,Occupancy,-4001.28
+BR-101,2026-12,Other Operating,-3927.65
+BR-101,2026-12,Parts Revenue,3548.89
+BR-101,2026-12,Service Revenue,3717.51
+BR-101,2026-12,Subcontractors,-3237.58
+BR-102,2026-10,Contract Revenue,3096.87
+BR-102,2026-10,Direct Labor,-3950.09
+BR-102,2026-10,Fleet & Vehicles,-4561.48
+BR-102,2026-10,Materials & Supplies,-4652.05
+BR-102,2026-10,Occupancy,-4375.74
+BR-102,2026-10,Other Operating,-3697.80
+BR-102,2026-10,Parts Revenue,4809.04
+BR-102,2026-10,Service Revenue,3447.04
+BR-102,2026-10,Subcontractors,-3126.38
+BR-102,2026-11,Contract Revenue,1524.77
+BR-102,2026-11,Direct Labor,-3474.35
+BR-102,2026-11,Fleet & Vehicles,-3267.86
+BR-102,2026-11,Materials & Supplies,-3875.66
+BR-102,2026-11,Occupancy,-4137.89
+BR-102,2026-11,Other Operating,-1361.68
+BR-102,2026-11,Parts Revenue,4058.85
+BR-102,2026-11,Service Revenue,4185.34
+BR-102,2026-11,Subcontractors,-4311.57
+BR-102,2026-12,Contract Revenue,3853.06
+BR-102,2026-12,Direct Labor,-5808.52
+BR-102,2026-12,Fleet & Vehicles,-2424.58
+BR-102,2026-12,Materials & Supplies,-1766.60
+BR-102,2026-12,Occupancy,-3209.90
+BR-102,2026-12,Other Operating,-4448.14
+BR-102,2026-12,Parts Revenue,3353.69
+BR-102,2026-12,Service Revenue,2158.29
+BR-102,2026-12,Subcontractors,-4881.24
+BR-103,2026-10,Contract Revenue,4754.13
+BR-103,2026-10,Direct Labor,-3317.82
+BR-103,2026-10,Fleet & Vehicles,-4527.99
+BR-103,2026-10,Materials & Supplies,-5287.63
+BR-103,2026-10,Occupancy,-3025.93
+BR-103,2026-10,Other Operating,-2608.88
+BR-103,2026-10,Parts Revenue,2480.90
+BR-103,2026-10,Service Revenue,4416.32
+BR-103,2026-10,Subcontractors,-3679.59
+BR-103,2026-11,Contract Revenue,2553.97
+BR-103,2026-11,Direct Labor,-5489.59
+BR-103,2026-11,Fleet & Vehicles,-4693.35
+BR-103,2026-11,Materials & Supplies,-5434.81
+BR-103,2026-11,Occupancy,-2522.19
+BR-103,2026-11,Other Operating,-5121.74
+BR-103,2026-11,Parts Revenue,4192.63
+BR-103,2026-11,Service Revenue,3736.34
+BR-103,2026-11,Subcontractors,-4023.91
+BR-103,2026-12,Contract Revenue,3589.07
+BR-103,2026-12,Direct Labor,-4478.98
+BR-103,2026-12,Fleet & Vehicles,-5044.33
+BR-103,2026-12,Materials & Supplies,-5141.43
+BR-103,2026-12,Occupancy,-2859.67
+BR-103,2026-12,Other Operating,-3433.12
+BR-103,2026-12,Parts Revenue,2847.58
+BR-103,2026-12,Service Revenue,3915.19
+BR-103,2026-12,Subcontractors,-6053.39
+BR-104,2026-10,Contract Revenue,3112.03
+BR-104,2026-10,Direct Labor,-2394.31
+BR-104,2026-10,Fleet & Vehicles,-2967.15
+BR-104,2026-10,Materials & Supplies,-3742.84
+BR-104,2026-10,Occupancy,-3586.81
+BR-104,2026-10,Other Operating,-4692.84
+BR-104,2026-10,Parts Revenue,3668.90
+BR-104,2026-10,Service Revenue,3729.84
+BR-104,2026-10,Subcontractors,-5732.27
+BR-104,2026-11,Contract Revenue,3582.29
+BR-104,2026-11,Direct Labor,-4267.76
+BR-104,2026-11,Fleet & Vehicles,-3195.58
+BR-104,2026-11,Materials & Supplies,-2915.92
+BR-104,2026-11,Occupancy,-4073.45
+BR-104,2026-11,Other Operating,-4694.22
+BR-104,2026-11,Parts Revenue,2849.09
+BR-104,2026-11,Service Revenue,3039.99
+BR-104,2026-11,Subcontractors,-4930.46
+BR-104,2026-12,Contract Revenue,3229.62
+BR-104,2026-12,Direct Labor,-2433.30
+BR-104,2026-12,Fleet & Vehicles,-4091.59
+BR-104,2026-12,Materials & Supplies,-4750.61
+BR-104,2026-12,Occupancy,-5779.75
+BR-104,2026-12,Other Operating,-3358.09
+BR-104,2026-12,Parts Revenue,3390.87
+BR-104,2026-12,Service Revenue,2705.58
+BR-104,2026-12,Subcontractors,-2459.47
+BR-105,2026-10,Contract Revenue,2803.50
+BR-105,2026-10,Direct Labor,-4025.90
+BR-105,2026-10,Fleet & Vehicles,-3927.71
+BR-105,2026-10,Materials & Supplies,-2663.98
+BR-105,2026-10,Occupancy,-3812.36
+BR-105,2026-10,Other Operating,-4785.94
+BR-105,2026-10,Parts Revenue,2071.45
+BR-105,2026-10,Service Revenue,3183.27
+BR-105,2026-10,Subcontractors,-1817.94
+BR-105,2026-11,Contract Revenue,3556.15
+BR-105,2026-11,Direct Labor,-5021.56
+BR-105,2026-11,Fleet & Vehicles,-3291.38
+BR-105,2026-11,Materials & Supplies,-3496.70
+BR-105,2026-11,Occupancy,-5151.31
+BR-105,2026-11,Other Operating,-3465.34
+BR-105,2026-11,Parts Revenue,3382.37
+BR-105,2026-11,Service Revenue,3959.93
+BR-105,2026-11,Subcontractors,-6963.90
+BR-105,2026-12,Contract Revenue,3338.95
+BR-105,2026-12,Direct Labor,-4593.37
+BR-105,2026-12,Fleet & Vehicles,-3498.14
+BR-105,2026-12,Materials & Supplies,-5094.54
+BR-105,2026-12,Occupancy,-4559.10
+BR-105,2026-12,Other Operating,-3365.86
+BR-105,2026-12,Parts Revenue,4543.16
+BR-105,2026-12,Service Revenue,3658.55
+BR-105,2026-12,Subcontractors,-3520.41
+BR-106,2026-10,Contract Revenue,3065.51
+BR-106,2026-10,Direct Labor,-1760.46
+BR-106,2026-10,Fleet & Vehicles,-4690.00
+BR-106,2026-10,Materials & Supplies,-4883.84
+BR-106,2026-10,Occupancy,-3422.94
+BR-106,2026-10,Other Operating,-2807.76
+BR-106,2026-10,Parts Revenue,2982.97
+BR-106,2026-10,Service Revenue,4024.82
+BR-106,2026-10,Subcontractors,-4424.06
+BR-106,2026-11,Contract Revenue,4590.80
+BR-106,2026-11,Direct Labor,-5367.91
+BR-106,2026-11,Fleet & Vehicles,-3698.24
+BR-106,2026-11,Materials & Supplies,-3787.20
+BR-106,2026-11,Occupancy,-3198.43
+BR-106,2026-11,Other Operating,-5729.04
+BR-106,2026-11,Parts Revenue,3511.42
+BR-106,2026-11,Service Revenue,2755.50
+BR-106,2026-11,Subcontractors,-3004.02
+BR-106,2026-12,Contract Revenue,3582.52
+BR-106,2026-12,Direct Labor,-2006.13
+BR-106,2026-12,Fleet & Vehicles,-5449.56
+BR-106,2026-12,Materials & Supplies,-3147.84
+BR-106,2026-12,Occupancy,-2638.19
+BR-106,2026-12,Other Operating,-4925.84
+BR-106,2026-12,Parts Revenue,3948.90
+BR-106,2026-12,Service Revenue,4051.75
+BR-106,2026-12,Subcontractors,-2026.60
+BR-107,2026-10,Contract Revenue,3761.65
+BR-107,2026-10,Direct Labor,-3985.36
+BR-107,2026-10,Fleet & Vehicles,-5791.07
+BR-107,2026-10,Materials & Supplies,-3959.88
+BR-107,2026-10,Occupancy,-3436.20
+BR-107,2026-10,Other Operating,-6076.89
+BR-107,2026-10,Parts Revenue,3367.16
+BR-107,2026-10,Service Revenue,2520.20
+BR-107,2026-10,Subcontractors,-6415.79
+BR-107,2026-11,Contract Revenue,3583.41
+BR-107,2026-11,Direct Labor,-3255.15
+BR-107,2026-11,Fleet & Vehicles,-4479.25
+BR-107,2026-11,Materials & Supplies,-5067.40
+BR-107,2026-11,Occupancy,-3751.96
+BR-107,2026-11,Other Operating,-3783.82
+BR-107,2026-11,Parts Revenue,3838.44
+BR-107,2026-11,Service Revenue,3875.25
+BR-107,2026-11,Subcontractors,-2430.76
+BR-107,2026-12,Contract Revenue,3801.08
+BR-107,2026-12,Direct Labor,-4527.63
+BR-107,2026-12,Fleet & Vehicles,-3527.79
+BR-107,2026-12,Materials & Supplies,-4359.55
+BR-107,2026-12,Occupancy,-1066.29
+BR-107,2026-12,Other Operating,-4424.54
+BR-107,2026-12,Parts Revenue,3637.49
+BR-107,2026-12,Service Revenue,2124.75
+BR-107,2026-12,Subcontractors,-6820.86
+BR-108,2026-10,Contract Revenue,2662.44
+BR-108,2026-10,Direct Labor,-2937.63
+BR-108,2026-10,Fleet & Vehicles,-1999.53
+BR-108,2026-10,Materials & Supplies,-4124.68
+BR-108,2026-10,Occupancy,-3036.77
+BR-108,2026-10,Other Operating,-2927.45
+BR-108,2026-10,Parts Revenue,3172.19
+BR-108,2026-10,Service Revenue,3004.13
+BR-108,2026-10,Subcontractors,-2258.41
+BR-108,2026-11,Contract Revenue,3381.22
+BR-108,2026-11,Direct Labor,-4573.41
+BR-108,2026-11,Fleet & Vehicles,-6600.94
+BR-108,2026-11,Materials & Supplies,-4509.09
+BR-108,2026-11,Occupancy,-2843.77
+BR-108,2026-11,Other Operating,-2562.19
+BR-108,2026-11,Parts Revenue,3722.13
+BR-108,2026-11,Service Revenue,2440.75
+BR-108,2026-11,Subcontractors,-4394.16
+BR-108,2026-12,Direct Labor,-1392.15
+BR-108,2026-12,Fleet & Vehicles,-2276.15
+BR-108,2026-12,Materials & Supplies,-2792.65
+BR-108,2026-12,Occupancy,-4345.06
+BR-108,2026-12,Other Operating,-4528.21
+BR-108,2026-12,Parts Revenue,2422.66
+BR-108,2026-12,Service Revenue,2725.16
+BR-108,2026-12,Subcontractors,-3318.53
+BR-109,2026-12,Other Operating,-412.50
